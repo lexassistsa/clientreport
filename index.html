@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Client Research Report</title>
+
+<style>
+body {
+  font-family: Georgia, "Times New Roman", serif;
+  background: #f4f6f8;
+  text-align: center;
+}
+
+button {
+  margin-top: 100px;
+  padding: 12px 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#report {
+  display: none;
+  max-width: 750px;
+  margin: 30px auto;
+  background: white;
+  padding: 35px;
+  box-shadow: 0 5px 25px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.logo {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.logo img {
+  width: 180px;
+}
+
+details {
+  margin-bottom: 12px;
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<button onclick="openReport()">Open Client Research Report</button>
+
+<div id="report">
+
+  <!-- LOGO -->
+  <div class="logo">
+    <img src="logo.jpg">
+  </div>
+
+  <h1 style="text-align:center; margin-bottom:5px;">Client Research Report</h1>
+<p style="text-align:center; font-size:13px; color:#666; margin-top:0;">
+  LexAssist SA – Confidential Case Assessment
+</p>
+
+  <p><strong>Case Status:</strong> Processing Initiated<br>
+  <strong>Update:</strong> Initial review and legal research phase commenced</p>
+
+  <p style="font-size:13px;">
+    ▶ Click on each section below to view detailed information
+  </p>
+
+  <details open>
+    <summary>▶ ▶ Case Review & Analysis</summary>
+    <p>
+      We did examine your case in detail and carefully assessed the information provided.
+      Key legal aspects relevant to your matter have been identified, and the foundation for further legal consideration has been established.
+      This initial review allows us to determine the most appropriate direction for your case moving forward.
+    </p>
+  </details>
+
+  <details open>
+    <summary>▶ ▶ Legal Research & Precedent Evaluation</summary>
+    <p>
+      We did conduct legal research reflecting on your case and reviewed relevant High Court judgments and comparable legal outcomes.
+      This process ensures that your matter is aligned with established legal principles and supported by appropriate precedent where applicable.
+    </p>
+  </details>
+
+  <details open>
+    <summary>▶ ▶ Structured Professional Reporting</summary>
+    <p>
+      We will deliver structured and professionally prepared reports that clearly outline your case position.
+      These reports will include timelines, legal reasoning, and supporting references, ensuring that all information is presented in a clear and legally relevant manner.
+    </p>
+  </details>
+
+  <details open>
+    <summary>▶ ▶ Confidential Client Handling</summary>
+    <p>
+      All information relating to your case is treated with strict confidentiality.
+      We ensure that your details are handled securely, and communication will be maintained in a professional and discreet manner throughout the process.
+    </p>
+  </details>
+
+  <details open>
+    <summary>▶ ▶ Progress & Next Phase</summary>
+    <p>
+      Your matter has now entered the initial assessment phase.
+      Further updates will follow as progress continues, and additional steps will be communicated where necessary to advance your case effectively.
+    </p>
+  </details>
+
+  <details open>
+    <summary>▶ ▶ Quotation & Formal Engagement</summary>
+    <p>
+      A formal quotation will be provided based on the scope, complexity, and requirements of your matter.
+      This ensures full transparency before proceeding to the next stage of professional engagement.
+    </p>
+  </details>
+
+  <p><strong>Notice:</strong> This report is confidential and intended solely for the client. Please ensure that it is accessed privately.</p>
+
+</div>
+
+<script>
+function openReport() {
+  document.getElementById("report").style.display = "block";
+
+  setTimeout(() => {
+    let items = document.querySelectorAll("details");
+    items.forEach(i => i.removeAttribute("open"));
+  }, 2000);
+}
+</script>
+
+</body>
+</html>
